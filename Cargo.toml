@@ -1,18 +1,18 @@
 [package]
-name = "inittab"
+name = "sigmaos-inittab"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: inittab"
-repository = "https://github.com/AaryanSinghChauhan09/inittab"
+description = "SysV inittab parser and runlevel action dispatcher"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-inittab"
 license = "GPL-3.0-or-later"
 keywords = ["sigmaos", "os", "systems"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "inittab_lib"
+name = "sigmaos_inittab_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 

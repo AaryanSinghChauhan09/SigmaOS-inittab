@@ -1,6 +1,6 @@
 //! Integration tests for inittab.
 
-use inittab_lib::{Component, ComponentLifecycle};
+use sigmaos_inittab_lib::{Component, ComponentLifecycle};
 
 #[test]
 fn component_initialises_and_runs() {

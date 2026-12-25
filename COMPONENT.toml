@@ -1,17 +1,17 @@
 [component]
-name = "inittab"
+name = "SigmaOS-inittab"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS inittab component"
+description = "SysV inittab parser and runlevel action dispatcher: 14 action keywords, per-action runlevel rules, boot+runlevel action plans"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["inittab-parser", "runlevel-planner", "init-actions"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "19 tests green; CLI e2e verified (demo plans, parse/plan/default on file)"
+next_milestone = "utmp tracking, respawn supervision, askfirst prompt, powerfail wiring"
