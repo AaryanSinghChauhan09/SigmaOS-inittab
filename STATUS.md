@@ -23,3 +23,16 @@ Single mechanism-only module over the fleet `ComponentLifecycle` scaffold; pure 
 ## 4. Honest limits & scope split
 
 Planning layer only — execution belongs to an init runtime. `SigmaOS-runlevel` (planned "runlevel state machine") is subsumed by this component's plan/transition model; consolidate on publish.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** utmp tracking, respawn supervision, askfirst prompt, powerfail wiring
+- **Test evidence:** 19 tests green; CLI e2e verified (demo plans, parse/plan/default on file)
+- Declared next milestone: utmp tracking, respawn supervision, askfirst prompt, powerfail wiring
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
