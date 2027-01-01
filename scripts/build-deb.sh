@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SysV inittab parser and runlevel action dispatcher
- SysV inittab parser and runlevel action dispatcher
+ SigmaOS component: SysV inittab parser and runlevel action dispatcher
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
