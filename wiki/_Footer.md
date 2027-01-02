@@ -1,0 +1,1 @@
+**SigmaOS-inittab** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-inittab) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-inittab/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
