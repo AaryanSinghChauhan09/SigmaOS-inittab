@@ -1,6 +1,7 @@
 ## SigmaOS-inittab
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-inittab — Development Plan
 - [INITTAB_Wiki](INITTAB_Wiki.md) — SigmaOS-inittab Component Wiki
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-inittab — Regression Matrix
 - [SIGMAOS-INITTAB_Wiki](SIGMAOS-INITTAB_Wiki.md) — SigmaOS-SigmaOS-inittab Component Wiki
