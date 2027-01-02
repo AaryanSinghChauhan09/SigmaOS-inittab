@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! inittab — SysV inittab parser + runlevel action planner CLI.
 //!
 //! Commands:
